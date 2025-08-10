@@ -1,0 +1,27 @@
+{
+  "name": "erc721-mint",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/alpdeniz/erc721-mint#readme",
+  "bugs": {
+    "url": "https://github.com/alpdeniz/erc721-mint/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alpdeniz/erc721-mint.git"
+  },
+  "license": "ISC",
+  "author": "alpdeniz@protonmail.com",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^4.1.0",
+    "hardhat": "^2.26.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
